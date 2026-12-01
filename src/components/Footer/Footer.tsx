@@ -8,7 +8,7 @@ export function Footer() {
       <ul className="social-links">
         <li>
           <a
-            href="https://www.facebook.com/ShahafKrinitz/"
+            href="https://www.facebook.com/profile.php?id=61592267334915"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -19,7 +19,7 @@ export function Footer() {
 
         <li>
           <a
-            href="https://www.instagram.com/asikrinitz/"
+            href="https://www.instagram.com/asikrinitz_design/"
             target="_blank"
             rel="noopener noreferrer"
           >
